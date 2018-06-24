@@ -4,19 +4,32 @@ This is my first real personal programming project. I've been aware of Google's 
 
 **Current Features:**
 > Parse jSON data directly from Google TakeOut and turn it into readable(and compressed) text. 
+
 > Access LocationIQ API to translate coordinates into real addresses
+
 > Utilise object-oriented programming to turn raw text into usable and comprehensive objects
+
 > Map a trail of all known locations (NEEDS WORK)
 
 
 **TODO:**
 > Clean code
+
 > Comment / JavaDoc
+
+
 > Remove inefficiency / repetitive code
+
 > Update methods to match description
+
 > Improve generalizability
+
 > Fix issue with data black holes that effect path lines in GUI
+
 > Implement graphical / interactable map
+
 LOCATION OBJECTS:
+
 > Find local averages (locations centers)
+
 > Fix toString bugs with uncommon address types
